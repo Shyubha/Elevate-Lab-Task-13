@@ -1,0 +1,9 @@
+Task 13 – BI Dashboard Storytelling
+
+Key Insights:
+1. Technology category leads in sales and profit margin.
+2. West region outperforms other regions consistently.
+3. Sales peak during year-end months indicating seasonality.
+
+Conclusion:
+This dashboard provides executive-ready insights using KPIs, trends, and region-wise performance analysis.
